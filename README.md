@@ -43,15 +43,19 @@ I also run **[PSBM Labs](https://psbmlabs.github.io/)**, my software company, wh
 
 ---
 
-## Career Progression at PaiNest
+## Career Progression
 
 | Role | Company | Period |
 |------|---------|--------|
 | **Senior Software Engineer** | PaiNest (painest.com) | Current |
 | Executive Programmer | PaiNest | Promoted from Junior Executive Programmer |
 | Junior Executive Programmer | PaiNest | Joined 5 April 2025 |
+| ICT Lecturer (HSC & Honours) | WSB Academy | 2023 – 2025 |
+| Mobile Development Trainer | WSB Academy | 2023 – 2025 |
+| Database Design Trainer | WSB Academy | 2023 – 2025 |
+| Freelancing Trainer | WSB Academy | 2023 – 2025 |
 
-Continuous growth within the same company, from junior to senior engineer.
+From teaching and mentoring students to building production software, and growing from junior to senior engineer within the same company.
 
 ---
 
@@ -154,9 +158,11 @@ More projects and articles: [prothesbarai.github.io](https://prothesbarai.github
 - Perform end-to-end testing, debugging and performance optimization
 - Collaborate with cross-functional teams on requirements, system design and delivery
 
-**ICT Lecturer & IT Trainer — WSB Academy, Barisal** *(Jan 2023 – Mar 2025)*
+**ICT Lecturer (HSC & Honours) and IT Trainer — WSB Academy, Barisal** *(2023 – 2025)*
+*Roles: ICT Lecturer · Mobile Development Trainer · Database Design Trainer · Freelancing Trainer*
 
-- Trained students and professionals in Android (Flutter, Java), web design and ICT
+- Taught ICT to HSC and Honours level students as a Lecturer
+- Trained students and professionals in mobile app development (Flutter, Java), database design and freelancing
 - Designed hands-on, real-world projects covering REST APIs, Firebase and databases
 - Conducted workshops and seminars on mobile and web development best practices
 
