@@ -1,63 +1,61 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3500&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Hi,+I'm+Prothes+Barai+👋;Flutter+%2B+Go+(Golang)+Engineer;Python+%7C+AI%2FML+%7C+Automation;Building+Scalable+Apps,+APIs+%26+Packages;Open+to+Job+Opportunities+🚀" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&color=0E75B6&center=true&vCenter=true&width=760&lines=Prothes+Barai;Senior+Software+Engineer+%40+PaiNest;Flutter+%7C+Go+(Golang)+%7C+Python+%7C+AI%2FML;Building+Scalable+Apps%2C+APIs+%26+Packages" alt="Prothes Barai - Senior Software Engineer at PaiNest" />
 
-<h3>Flutter Specialist · Go (Golang) Backend Developer · Python / ML & Automation · Package Author · Based in Dhaka, Bangladesh 🇧🇩</h3>
+<h3>Senior Software Engineer at PaiNest &nbsp;·&nbsp; Founder-led Engineering at PSBM Labs</h3>
+
+<p>Flutter · Go (Golang) · Python · Machine Learning · Package Author<br/>Dhaka, Bangladesh 🇧🇩</p>
 
 <p>
-  <img src="https://img.shields.io/badge/Open%20to%20Work-Yes-brightgreen?style=for-the-badge" alt="Open to work" />
-  <img src="https://img.shields.io/badge/Experience-3%2B%20Years-0e75b6?style=for-the-badge" alt="Experience" />
-  <img src="https://img.shields.io/badge/Flutter-Apps%20on%20Play%20Store-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Backend-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Python-ML%20%26%20Automation-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Kaggle-Model%20Training-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+  <img src="https://img.shields.io/badge/Open%20to%20Opportunities-Yes-brightgreen?style=for-the-badge" alt="Open to opportunities" />
+  <img src="https://img.shields.io/badge/Role-Senior%20Software%20Engineer-0e75b6?style=for-the-badge" alt="Role" />
+  <img src="https://img.shields.io/badge/Experience-3%2B%20Years-555555?style=for-the-badge" alt="Experience" />
 </p>
 
 <p>
-  <a href="https://prothesbarai.github.io/"><img src="https://img.shields.io/badge/Portfolio-prothesbarai.github.io-0e75b6?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
-  <a href="https://bd.linkedin.com/in/prothesbarai"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:engr.prothes@gmail.com"><img src="https://img.shields.io/badge/Email-engr.prothes@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://prothesbarai.github.io/"><img src="https://img.shields.io/badge/Portfolio-prothesbarai.github.io-0e75b6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://bd.linkedin.com/in/prothesbarai"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:engr.prothes@gmail.com"><img src="https://img.shields.io/badge/Email-engr.prothes@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-I'm a **Flutter + Go (Golang) engineer with 3+ years of experience** building production mobile apps **and the backends that power them**. I currently work as an **Executive Programmer at [painest.com](https://painest.com)**, where I ship cross-platform Flutter apps (Android & iOS) and design **Go REST APIs** backed by **MySQL and Firebase**.
+I am a **Senior Software Engineer at [PaiNest](https://painest.com)** with 3+ years of experience building production mobile applications and the backend services behind them. I own features end to end: **Flutter UI → Go REST API → database → Play Store release**.
 
-On the mobile side I focus on clean, scalable architecture: **Provider state management with the Repository pattern**, **Hive for fast offline/local storage**, and real-world engagement features like **Push Notifications, Deep Linking and QR-code Scan Deep Linking**. On the server side I build the APIs, authentication and business logic in **Go**, so I can own a feature from the UI all the way down to the database.
+I joined PaiNest on **5 April 2025** as a Junior Executive Programmer, was promoted to Executive Programmer, and now work as a **Senior Software Engineer**, leading the design and delivery of the Paikaree / PaiNest product ecosystem.
 
-Beyond apps, I use **Python** for real company work: **training machine-learning models on Kaggle**, building **product-based search** and writing **automation scripts** that remove repetitive manual work. I also design and publish **reusable Flutter packages** under [PSBM Labs](https://github.com/psbmlabs), like [`unified_analytics_kit`](https://github.com/psbmlabs/unified_analytics_kit) and [`payflow`](https://github.com/psbmlabs/payflow).
+I also run **[PSBM Labs](https://psbmlabs.github.io/)**, my software company, where I build and maintain reusable open-source Flutter packages used to ship features faster.
 
-Before that, I was an **ICT Lecturer & IT Trainer at WSB Academy**, which sharpened my **communication, mentoring and ability to explain complex ideas simply**.
+**What I bring to a team**
 
-**What I bring to a team:**
-
-- ✅ True end-to-end ownership: Flutter UI → Go API → database → Play Store release
-- ✅ Clean architecture: Provider + Repository pattern, separation of UI, business logic and data layers
-- ✅ Offline-first thinking with Hive caching and smart sync with REST APIs
-- ✅ Deep linking (app links, push-notification routing, QR scan → in-app navigation)
-- ✅ Python for ML model training, product search and automation: data → model → working feature
-- ✅ Package-level thinking: I build reusable, documented libraries (analytics, payments) that other teams can plug in
-- ✅ Fast learner who thrives under pressure and collaborates well with cross-functional teams
-
----
-
-## 🚀 Currently
-
-- 💼 **Executive Programmer** @ painest.com (Apr 2025 – Present)
-- 🧠 Training **ML models (Kaggle)** and building **product-based search** and **automation** with Python
-- 📦 Maintaining open-source Flutter packages: **unified_analytics_kit** and **payflow**
-- ⚙️ Working on **Flutter apps + Go backend APIs** (Provider, Repository pattern, Hive, Deep Linking, FCM)
-- 🏢 Building products under the **Paikaree / PaiNest** ecosystem and running **[PSBM Labs](https://psbmlabs.github.io/)**, our software business
-- 🌱 Learning **AI/ML, Cybersecurity and Unreal Engine**
-- 🤝 Open to **full-time roles, remote opportunities, freelance and collaborations** in Software, AI and Security
+- End-to-end ownership of mobile products, from architecture to store release
+- Clean, maintainable architecture: Provider + Repository pattern, clear separation of UI, business logic and data layers
+- Offline-first apps with Hive caching and reliable REST API sync
+- Engagement features: Push Notifications (FCM), Deep Linking and QR-scan deep linking
+- Go backend development: REST APIs, authentication, MySQL and Firebase integration
+- Python for ML model training, product-based search and automation
+- Package-level thinking: documented, reusable libraries other teams can adopt
+- Mentoring and clear communication, built from 2+ years of teaching and training
 
 ---
 
-## 🛠️ Tech Stack
+## Career Progression at PaiNest
+
+| Role | Company | Period |
+|------|---------|--------|
+| **Senior Software Engineer** | PaiNest (painest.com) | Current |
+| Executive Programmer | PaiNest | Promoted from Junior Executive Programmer |
+| Junior Executive Programmer | PaiNest | Joined 5 April 2025 |
+
+Continuous growth within the same company, from junior to senior engineer.
+
+---
+
+## Tech Stack
 
 **Mobile**
 
@@ -71,35 +69,33 @@ Before that, I was an **ICT Lecturer & IT Trainer at WSB Academy**, which sharpe
 
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,wordpress&perline=8" />
 
-**Tools & Others**
+**Tools**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,cpp,c,unreal,opencv,tensorflow&perline=9" />
 
 | Area | Skills |
 |------|--------|
-| 📱 **Flutter** | Dart, Provider State Management, Repository Pattern, Hive (Local Storage), Push Notifications (FCM), Deep Linking, QR Scan Deep Linking, Android/iOS |
-| ⚙️ **Backend (Go)** | Golang REST APIs, Authentication, Clean Project Structure, MySQL integration, JSON |
-| 🔌 **API & Others** | REST API Integration, Python, PHP |
-| 🔥 **Firebase** | Authentication, Realtime Database, Firestore, Analytics, Crashlytics, FCM |
-| 🗄️ **Databases** | MySQL, SQLite, Firebase |
-| 🌐 **Web** | HTML5, CSS3, JavaScript, Bootstrap 5, WordPress Customization |
-| 🐍 **Python / AI-ML** | Model training (Kaggle), product-based search, automation scripts, OpenCV, TensorFlow |
-| ⚙️ **Practices** | Agile, Git/Version Control, Debugging, Testing, Performance Optimization |
+| **Flutter** | Dart, Provider, Repository Pattern, Hive, Push Notifications (FCM), Deep Linking, QR Scan Deep Linking, Android / iOS |
+| **Backend (Go)** | REST APIs, Authentication, Clean Project Structure, MySQL, JSON |
+| **Firebase** | Authentication, Realtime Database, Firestore, Analytics, Crashlytics, FCM |
+| **Python / AI-ML** | Kaggle model training, product-based search, automation, OpenCV, TensorFlow |
+| **Databases** | MySQL, SQLite, Firebase |
+| **Web** | HTML5, CSS3, JavaScript, Bootstrap 5, WordPress |
+| **Practices** | Agile, Git, Testing, Debugging, Performance Optimization |
 
 ---
 
-## 📦 Open-Source Flutter Packages
+## Open-Source Packages · [PSBM Labs](https://github.com/psbmlabs)
 
-Reusable packages I designed and built under **[PSBM Labs](https://github.com/psbmlabs)**, so teams can add big features with a few lines of code.
+### [unified_analytics_kit](https://github.com/psbmlabs/unified_analytics_kit)
 
-### 📊 [unified_analytics_kit](https://github.com/psbmlabs/unified_analytics_kit)
 One API to send analytics events to **Firebase, Facebook App Events and your own backend**.
 
-- ✅ Single `logEvent` call, with destinations chosen **app-wide, per screen or per call**
-- ✅ **Consent-first** design: denied by default, tracked per provider (privacy / GDPR friendly)
-- ✅ **Offline queue (Hive)** with batching, retry, exponential backoff and `Retry-After` support
-- ✅ Persistent **device ID**, event-name/parameter validation, and a documented backend contract
-- ✅ One failing provider never breaks the others
+- Single `logEvent` call; destinations selectable app-wide, per screen or per call
+- Consent-first design (denied by default, tracked per provider), privacy and GDPR friendly
+- Offline queue (Hive) with batching, retry, exponential backoff and `Retry-After` support
+- Persistent device ID, event-name and parameter validation, documented backend contract
+- One failing provider never breaks the others
 
 ```yaml
 dependencies:
@@ -108,73 +104,74 @@ dependencies:
       url: https://github.com/psbmlabs/unified_analytics_kit.git
 ```
 
-### 💳 [payflow](https://github.com/psbmlabs/payflow)
-A reusable **Wallet + Subscription payment UI & flow framework** for Flutter (it is not a gateway: you plug in Stripe, PayPal, bKash, Google Pay and others).
+### [payflow](https://github.com/psbmlabs/payflow)
 
-- ✅ Complete UI for **wallet, plans, subscriptions, refunds and transactions**
-- ✅ **22 built-in payment methods** (country-based), ~**80 currencies**, multi-language and dark theme
-- ✅ Safe against double-tap / double-charge with **Idempotency-Key**
-- ✅ Fully customizable: theme, builders, gateways, and your own repository (Go, Firebase, Supabase or anything)
-- ✅ Clear backend API contract + security rules (server-side verification, no secret keys in the app)
+A reusable **Wallet + Subscription payment UI and flow framework** for Flutter. It is not a gateway; you plug in Stripe, PayPal, bKash, Google Pay and others.
 
----
-
-## 🧠 Python, AI/ML & Automation
-
-- 🏆 **Model training on Kaggle** for company use cases: data cleaning, feature engineering, training and evaluation
-- 🔎 **Product-based search**: helping users find the right product faster with smarter matching and ranking
-- ⚙️ **Automation**: Python scripts and tools that remove repetitive manual tasks and connect systems together
-- 🛠️ Tools: Python, Pandas, NumPy, Scikit-learn, TensorFlow, OpenCV
+- Complete UI for wallet, plans, subscriptions, refunds and transactions
+- 22 built-in payment methods, ~80 currencies, multi-language and dark theme
+- Double-tap and double-charge protection with an Idempotency-Key
+- Fully customizable: theme, builders, gateways and your own repository (Go, Firebase, Supabase or anything)
+- Clear backend API contract and security rules (server-side verification, no secret keys in the app)
 
 ---
 
-## 📲 Featured Projects
+## Python, AI/ML & Automation
+
+- **Model training on Kaggle** for company use cases: data cleaning, feature engineering, training and evaluation
+- **Product-based search**: smarter matching and ranking so users find the right product faster
+- **Automation**: Python tools that remove repetitive manual work and connect systems
+- Tools: Python, Pandas, NumPy, Scikit-learn, TensorFlow, OpenCV
+
+---
+
+## Featured Projects
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| 🛒 **PaiNest – A Super App (Paikaree)** | E-commerce super app **live on Google Play** (released June 2025) with smart delivery-zone detection, merchant & customer experience | Flutter, Provider, Hive, Go API, Firebase |
-| 🏪 **PAI Merchant / PAI B2B / PaiBridge** | Merchant-facing and B2B apps: product management with multi-variant support, merchant search, analytics dashboards | Flutter, Provider, Hive, Go API |
-| 📝 **Text Studio** | Utility app with multiple text tools, published on Google Play | Flutter, AdMob |
-| 🛡️ **DailyShield** | Utility app with receipt scanner (OCR) and a redesigned dynamic home screen | Flutter, ML Kit |
-| 🚻 **Wash Room Management** | Office cleanliness reporting website with Google Sheet DB and Cloudinary image upload | HTML, CSS, JS |
-| 🤖 **Virtual Assistant Robot** | Voice-based desktop assistant | Python, PyAudio, PyWiki |
-| 🌍 **Country Guide Website** | Responsive information website | HTML, CSS, Bootstrap |
-| 🆘 **Emergency Help App** | Android app with splash screen, grid/list views, internet checker and animations | Java / Android |
+| **PaiNest – Super App (Paikaree)** | E-commerce super app live on Google Play (June 2025) with smart delivery-zone detection and merchant / customer experiences | Flutter, Provider, Hive, Go API, Firebase |
+| **PAI Merchant / PAI B2B / PaiBridge** | Merchant and B2B apps: multi-variant product management, merchant search, analytics dashboards | Flutter, Provider, Hive, Go API |
+| **Text Studio** | Multi-tool text utility app on Google Play | Flutter, AdMob |
+| **DailyShield** | Utility app with OCR receipt scanner and dynamic home screen | Flutter, ML Kit |
+| **Wash Room Management** | Office cleanliness reporting site with Google Sheet DB and Cloudinary image upload | HTML, CSS, JS |
+| **Virtual Assistant Robot** | Voice-based desktop assistant | Python, PyAudio, PyWiki |
 
-👉 **More projects & articles:** [prothesbarai.github.io](https://prothesbarai.github.io/)
-👉 **Published apps:** [Google Play Developer Page](https://play.google.com/store/apps/dev?id=5400973174111764815)
+More projects and articles: [prothesbarai.github.io](https://prothesbarai.github.io/) · Published apps: [Google Play Developer Page](https://play.google.com/store/apps/dev?id=5400973174111764815)
 
 ---
 
-## 💼 Experience
+## Experience
 
-**Executive Programmer — painest.com, Dhaka** *(Apr 2025 – Present)*
-- Design, develop and deploy cross-platform Flutter apps for Android and iOS using **Provider + Repository pattern** and **Hive** local storage
-- Build backend REST APIs in **Go (Golang)** with MySQL and Firebase
-- Implement **Push Notifications, Deep Linking and QR-scan deep linking** for in-app navigation
+**Senior Software Engineer — PaiNest, Dhaka** *(Apr 2025 – Present)*
+*Junior Executive Programmer → Executive Programmer → Senior Software Engineer*
+
+- Design, develop and ship cross-platform Flutter apps (Android and iOS) using Provider + Repository pattern and Hive
+- Build backend REST APIs in Go (Golang) with MySQL and Firebase
+- Implement Push Notifications, Deep Linking and QR-scan deep linking for in-app navigation
 - Integrate REST APIs, JSON and MySQL for real-time data management
-- Implement Firebase Auth, Realtime Database, Firestore and Push Notifications
-- Build responsive front-ends with HTML5, CSS3, JavaScript and Bootstrap 5
+- Implement Firebase Auth, Realtime Database, Firestore and FCM
+- Train ML models and build product search and automation with Python
 - Perform end-to-end testing, debugging and performance optimization
 - Collaborate with cross-functional teams on requirements, system design and delivery
 
 **ICT Lecturer & IT Trainer — WSB Academy, Barisal** *(Jan 2023 – Mar 2025)*
+
 - Trained students and professionals in Android (Flutter, Java), web design and ICT
-- Designed hands-on, real-world projects; taught REST APIs, Firebase and databases
+- Designed hands-on, real-world projects covering REST APIs, Firebase and databases
 - Conducted workshops and seminars on mobile and web development best practices
 
 ---
 
-## 🎓 Education & Training
+## Education & Training
 
-- 🎓 **B.Sc. in Computer Science & Engineering** — Barisal Information Technology College (2022)
-- 📚 **Gaming Software Development** (C++, Unreal Engine) — MSB Academy (2024)
-- 📚 **Android Software Development** (Java, Flutter, REST API, Firebase) — Bongo Academy (2022–2023)
-- 📚 **Professional Web Design** (HTML5, CSS3, Bootstrap, JavaScript) — Pixel IT Institute (2020–2021)
+- **B.Sc. in Computer Science & Engineering** — Barisal Information Technology College (2022)
+- Gaming Software Development (C++, Unreal Engine) — MSB Academy (2024)
+- Android Software Development (Java, Flutter, REST API, Firebase) — Bongo Academy (2022–2023)
+- Professional Web Design (HTML5, CSS3, Bootstrap, JavaScript) — Pixel IT Institute (2020–2021)
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -187,34 +184,29 @@ A reusable **Wallet + Subscription payment UI & flow framework** for Flutter (it
 
 ---
 
-## 🌐 Find Me Online
+## Find Me Online
 
 | Platform | Link |
 |----------|------|
-| 🌍 Personal Website | [prothesbarai.github.io](https://prothesbarai.github.io/) |
-| 🏢 Business Website (PSBM Labs) | [psbmlabs.github.io](https://psbmlabs.github.io/) |
-| 📦 PSBM Labs on GitHub | [github.com/psbmlabs](https://github.com/psbmlabs) |
-| 💼 LinkedIn | [linkedin.com/in/prothesbarai](https://bd.linkedin.com/in/prothesbarai) |
-| 📱 Google Play | [Developer Account](https://play.google.com/store/apps/dev?id=5400973174111764815) |
-| 🔐 TryHackMe | [engr.prothes](https://tryhackme.com/p/engr.prothes) |
-| ▶️ YouTube | [@developerprothes](https://www.youtube.com/@developerprothes) |
-| 📘 Facebook | [engr.prothes](https://www.facebook.com/engr.prothes/) |
+| Portfolio | [prothesbarai.github.io](https://prothesbarai.github.io/) |
+| PSBM Labs | [psbmlabs.github.io](https://psbmlabs.github.io/) · [github.com/psbmlabs](https://github.com/psbmlabs) |
+| LinkedIn | [linkedin.com/in/prothesbarai](https://bd.linkedin.com/in/prothesbarai) |
+| Google Play | [Developer Account](https://play.google.com/store/apps/dev?id=5400973174111764815) |
+| TryHackMe | [engr.prothes](https://tryhackme.com/p/engr.prothes) |
+| YouTube | [@developerprothes](https://www.youtube.com/@developerprothes) |
+| Facebook | [engr.prothes](https://www.facebook.com/engr.prothes/) |
 
 ---
 
-## 📫 Let's Work Together
+## Let's Work Together
 
-> 💬 **Hiring for Flutter, Go or Python/ML? Call or message me anytime. I reply fast and I'm ready to join quickly.**
+I am open to **full-time, remote and relocation opportunities** in Flutter / Mobile, Go backend and Full-Stack engineering, as well as selected freelance collaborations.
 
-I'm actively looking for opportunities where I can build impactful products with a great team. If you're hiring for a **Flutter / Mobile / Full-Stack** role, or have a project in mind, I'd love to hear from you.
-
-- 📧 **Email:** [engr.prothes@gmail.com](mailto:engr.prothes@gmail.com) · [developerprothes16@gmail.com](mailto:developerprothes16@gmail.com)
-- 📞 **Phone / WhatsApp:** +880 1870-988995 · +880 1317-818826 · +880 1521-229494
-- 📍 **Location:** Dhaka, Bangladesh (open to remote & relocation)
+- **Email:** [engr.prothes@gmail.com](mailto:engr.prothes@gmail.com) · [developerprothes16@gmail.com](mailto:developerprothes16@gmail.com)
+- **LinkedIn:** [linkedin.com/in/prothesbarai](https://bd.linkedin.com/in/prothesbarai)
+- **Location:** Dhaka, Bangladesh
 
 <div align="center">
-
-⭐ *If you like my work, feel free to star a repo or connect with me!* ⭐
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=100&section=footer" width="100%" />
 
