@@ -108,16 +108,6 @@ dependencies:
       url: https://github.com/psbmlabs/unified_analytics_kit.git
 ```
 
-### [payflow](https://github.com/psbmlabs/payflow)
-
-A reusable **Wallet + Subscription payment UI and flow framework** for Flutter. It is not a gateway; you plug in Stripe, PayPal, bKash, Google Pay and others.
-
-- Complete UI for wallet, plans, subscriptions, refunds and transactions
-- 22 built-in payment methods, ~80 currencies, multi-language and dark theme
-- Double-tap and double-charge protection with an Idempotency-Key
-- Fully customizable: theme, builders, gateways and your own repository (Go, Firebase, Supabase or anything)
-- Clear backend API contract and security rules (server-side verification, no secret keys in the app)
-
 ---
 
 ## Python, AI/ML & Automation
