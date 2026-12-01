@@ -127,7 +127,7 @@ dependencies:
 | **PAI Merchant / PAI B2B / PaiBridge** | Merchant and B2B apps: multi-variant product management, merchant search, analytics dashboards | Flutter, Provider, Hive, Go API |
 | **Text Studio** | Multi-tool text utility app on Google Play | Flutter, AdMob |
 | **DailyShield** | Utility app with OCR receipt scanner and dynamic home screen | Flutter, ML Kit |
-| **Wash Room Management** | Office cleanliness reporting site with Google Sheet DB and Cloudinary image upload | HTML, CSS, JS |
+| **TvHub** | On-demand video streaming app with a modern OTT interface and ad integration | Flutter, ExoClick |
 | **Virtual Assistant Robot** | Voice-based desktop assistant | Python, PyAudio, PyWiki |
 
 More projects and articles: [prothesbarai.github.io](https://prothesbarai.github.io/) · Published apps: [Google Play Developer Page](https://play.google.com/store/apps/dev?id=5400973174111764815)
